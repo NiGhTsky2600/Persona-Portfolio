@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAMAGAWA-FORTFOLIO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <b>My portfolio</b>
+            <span>kulaog version</span>
+        </div>
+        <div class="nav-links">
+            <a href="#about">about</a>
+            <a href="#projects">projects</a>
+            <a href="#contact">contacts</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="eyebrow">web developer • creative coder</p>
+                <h1>Hi, <span id="name">ako si Jayvee</span></h1>
+                <p id="role-text">basta nag cocode ako pag trip ko lang kase compulsive yung motivation ko</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">View my work</a>
+                    <a href="#contact" class="btn btn-secondary">Hire me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="orb"></div>
+                <img src="profile.svg" alt="Jayvee portrait" class="profile-hero">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2>about me</h2>
+        <div class="about-content">
+            <img src="image.jpg" alt="yourphoto" class="profile">
+            <p>Im a developer kuno in the Philippines. Actually, nawawalan ako ng gana dito sa profession nato, ewan ko ba. Pero kahit ganon, still learning, still building, and still trying to improve.</p>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>pending project</h3>
+                <p>pending pato katamad na</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>javascript</span></div>
+                <a href="#" class="link">view demo</a>
+            </div>
+            <div class="card">
+                <h3>pending project(2)</h3>
+                <p>pending pato katamad na</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>javascript</span></div>
+                <a href="#" class="link">view code</a>
+            </div>
+            <div class="card">
+                <h3>pending project(3)</h3>
+                <p>pending pato katamad na</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>javascript</span></div>
+                <a href="#" class="link">view demo</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact me or Not</h2>
+        <form id="ContactForm" novalidate>
+            <input type="text" name="name" placeholder="jayvee pSogi" required>
+            <input type="email" name="email" placeholder="atonjayvee38@gmail.com" required>
+            <textarea name="message" placeholder="basta" required></textarea>
+            <button type="submit" class="btn">Send message</button>
+        </form>
+        <p id="formMsg" aria-live="polite"></p>
+    </section>
+
+    <footer>
+        <p>2026 jayvee pogi. built, tS</p>
+        <div class="Socials">
+            <a href="https://github.com/NiGhTsky2600">github</a> | <a href="#">basta link</a> | <a href="https://web.facebook.com/yo.boi.jayvee22/about">facebook ata to</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
